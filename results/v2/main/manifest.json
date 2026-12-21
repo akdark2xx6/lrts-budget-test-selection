@@ -1,0 +1,146 @@
+{
+ "script_sha256": "bde8246b346d0fcf60c0206084f93d06125d836296faf592f63ab9f8c5b92c70",
+ "zip_bytes": 3016466104,
+ "seed": 7,
+ "train_frac": 0.7,
+ "max_train": 1500,
+ "max_test": 700,
+ "neg": 200,
+ "budgets": [
+  0.02,
+  0.05,
+  0.1,
+  0.2,
+  0.3
+ ],
+ "workers": [
+  1,
+  8
+ ],
+ "python": "3.14.7",
+ "numpy": "2.5.5",
+ "pandas": "3.1.2",
+ "lightgbm": "4.7.0",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "projects": [
+  {
+   "project": "activemq",
+   "total_runs": 446,
+   "train_runs": 311,
+   "test_runs": 134,
+   "cutoff": 1699291666.0,
+   "train_s_lgbm": 0.8598093999898992,
+   "train_s_lgbm_no_ntests": 0.8803463999938685,
+   "train_s_lgbm_no_change": 1.041237600002205,
+   "calibration_sum_p_over_sum_y": 0.9270037136745045,
+   "test_failed_runs": 52
+  },
+  {
+   "project": "hadoop",
+   "total_runs": 1980,
+   "train_runs": 1386,
+   "test_runs": 594,
+   "cutoff": 1695363279.0,
+   "train_s_lgbm": 5.0591166999947745,
+   "train_s_lgbm_no_ntests": 3.42720210000698,
+   "train_s_lgbm_no_change": 3.301737600006163,
+   "calibration_sum_p_over_sum_y": 0.9676173602750138,
+   "test_failed_runs": 231
+  },
+  {
+   "project": "hbase",
+   "total_runs": 1018,
+   "train_runs": 711,
+   "test_runs": 306,
+   "cutoff": 1701077102.0,
+   "train_s_lgbm": 1.9236376999906497,
+   "train_s_lgbm_no_ntests": 1.819834299996728,
+   "train_s_lgbm_no_change": 1.640679000003729,
+   "calibration_sum_p_over_sum_y": 1.183329540416304,
+   "test_failed_runs": 128
+  },
+  {
+   "project": "hive",
+   "total_runs": 2131,
+   "train_runs": 1490,
+   "test_runs": 640,
+   "cutoff": 1686287964.0,
+   "train_s_lgbm": 3.59478329999547,
+   "train_s_lgbm_no_ntests": 3.4185531999974046,
+   "train_s_lgbm_no_change": 3.1370164999971166,
+   "calibration_sum_p_over_sum_y": 1.2481881791387963,
+   "test_failed_runs": 361
+  },
+  {
+   "project": "jackrabbit-oak",
+   "total_runs": 1654,
+   "train_runs": 1157,
+   "test_runs": 497,
+   "cutoff": 1698857298.0,
+   "train_s_lgbm": 2.9064142999995966,
+   "train_s_lgbm_no_ntests": 3.1006631000054767,
+   "train_s_lgbm_no_change": 2.9928865999972913,
+   "calibration_sum_p_over_sum_y": 0.17876827504249462,
+   "test_failed_runs": 239
+  },
+  {
+   "project": "james",
+   "total_runs": 5838,
+   "train_runs": 1500,
+   "test_runs": 700,
+   "cutoff": 1700756275.0,
+   "train_s_lgbm": 3.5062268000037875,
+   "train_s_lgbm_no_ntests": 3.5705712999915704,
+   "train_s_lgbm_no_change": 3.2210111000022152,
+   "calibration_sum_p_over_sum_y": 1.029443996921405,
+   "test_failed_runs": 260
+  },
+  {
+   "project": "kafka",
+   "total_runs": 53554,
+   "train_runs": 1500,
+   "test_runs": 700,
+   "cutoff": 1688733649.0,
+   "train_s_lgbm": 3.809906399997999,
+   "train_s_lgbm_no_ntests": 3.6624940000037896,
+   "train_s_lgbm_no_change": 3.3175573000044096,
+   "calibration_sum_p_over_sum_y": 1.240378901727696,
+   "test_failed_runs": 658
+  },
+  {
+   "project": "karaf",
+   "total_runs": 726,
+   "train_runs": 506,
+   "test_runs": 218,
+   "cutoff": 1665759695.0,
+   "train_s_lgbm": 2.4395739000028698,
+   "train_s_lgbm_no_ntests": 2.2282485000032466,
+   "train_s_lgbm_no_change": 1.5148077999911038,
+   "calibration_sum_p_over_sum_y": 0.4975420959270652,
+   "test_failed_runs": 59
+  },
+  {
+   "project": "log4j",
+   "total_runs": 528,
+   "train_runs": 369,
+   "test_runs": 159,
+   "cutoff": 1641809845.0,
+   "train_s_lgbm": 1.3564294000098016,
+   "train_s_lgbm_no_ntests": 1.291137099993648,
+   "train_s_lgbm_no_change": 1.3382243000087328,
+   "calibration_sum_p_over_sum_y": 0.30244501780179317,
+   "test_failed_runs": 54
+  }
+ ],
+ "feature_files": {
+  "activemq": "efafbd94412e82e2aa336424633bcd77257db6be4ad57fdce5708102c16ebbd0",
+  "hadoop": "c656fe472ddbdad11b0385da20c5cd60994e48ea31d87a5acf27021e9233be28",
+  "hbase": "68aa77b16def4b56eebac6db28d94b1f43e74922e48778a3f73ff9c08a7ddab0",
+  "hive": "061dc1865beebb15b77a2bb82c21e437c9498333c12c3b943cfb7c47ee5dd026",
+  "jackrabbit-oak": "e53cca47468f81049d017b6d77ea7ca33bf6e688abadec71c7142f74dd313890",
+  "james": "830e15aed9e352c586b371bccc9de4369937e26c3f0014d2aacba49022dfb8be",
+  "kafka": "0afb105be8fbf8c96063416ba0421a2b8aba49c624df95e71a61a243e8e63657",
+  "karaf": "5983096f51a929171fa48286387158db70c15dac921472b84c7730fb332be9a3",
+  "log4j": "0194d6aa1145c127c532e381e546df395af65ca2ffea90cf4662c8c6eb5b856a"
+ }
+}
