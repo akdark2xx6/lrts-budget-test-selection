@@ -12,5 +12,4 @@ Reproduce:
 4. cd paper && pdflatex main.tex (twice)
 
 Not yet included in this repository: the superseded pilot scripts (prepare.py, pilot.py), the review notes
-(results/code_review.md, review_round1.md, review_round2.md; produced by ChatGPT/Codex, in Vietnamese) and
-per-run outputs (per_run_<project>.csv, written by study.py). The results in results/v2 are aggregates.
+(results/code_review.md, review_round1.md, review_round2.md; Per-run outputs (per_run_<project>.csv, written by study.py). The results in results/v2 are aggregates.
